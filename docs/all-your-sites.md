@@ -22,7 +22,7 @@ On each **other site**:
 
 ## What happens then
 
-- Plugins on a connected site add tasks exactly as they would on the hub. On the hub, those tasks show **from where-to-buy on example.com**, and you can filter by site.
+- Plugins on a connected site add tasks exactly as they would on the hub. On the hub, those tasks show **from pulse-question on example.com**, and you can filter by site.
 - Ticking a task off on the hub can tell the site that added it, so that plugin knows the task is done. Plugins ask for this per task.
 - If the hub can't be reached, changes wait on the connected site and are sent in order every five minutes. Each change is tried for about two days.
 - Each connected site keeps its own settings. Only the hub has the list, the dashboard widget's full list and Google Calendar.

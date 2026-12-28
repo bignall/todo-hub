@@ -190,3 +190,8 @@
 .tdh-steps li {
 	margin-bottom: 8px;
 }
+
+/* Settings sections that other screens link to: keep them clear of the admin bar. */
+#tdh-role, #tdh-hub, #tdh-google, #tdh-list, #tdh-private, #tdh-remove {
+	scroll-margin-top: 48px;
+}

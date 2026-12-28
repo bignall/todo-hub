@@ -1,6 +1,7 @@
 <?php
 /**
- * The To-do menu: Task List, All Tasks, Add Task, Categories, Settings.
+ * The To-do menu: Task List, All Tasks, Add Task, Categories, Settings. (Setup Checklist,
+ * Help and About add themselves.)
  *
  * @package TodoHub
  */
@@ -42,12 +43,21 @@ final class Menu {
 
 	public static function more(): void {
 		if ( Settings::isConnector() ) {
-			add_submenu_page( self::SLUG, __( 'To-do Settings', 'todo-hub' ), __( 'Settings', 'todo-hub' ), 'manage_options', SettingsPage::SLUG, array( SettingsPage::class, 'render' ) );
+			self::settings();
 			return;
 		}
 		add_submenu_page( self::SLUG, __( 'Add Task', 'todo-hub' ), __( 'Add Task', 'todo-hub' ), Tasks::CAPABILITY, 'post-new.php?post_type=' . Tasks::POST_TYPE );
 		add_submenu_page( self::SLUG, __( 'Categories', 'todo-hub' ), __( 'Categories', 'todo-hub' ), Tasks::CAPABILITY, 'edit-tags.php?taxonomy=' . Tasks::TAXONOMY . '&post_type=' . Tasks::POST_TYPE );
-		add_submenu_page( self::SLUG, __( 'To-do Settings', 'todo-hub' ), __( 'Settings', 'todo-hub' ), 'manage_options', SettingsPage::SLUG, array( SettingsPage::class, 'render' ) );
+		self::settings();
+	}
+
+	private static function settings(): void {
+		$hook = add_submenu_page( self::SLUG, __( 'To-do Settings', 'todo-hub' ), __( 'Settings', 'todo-hub' ), 'manage_options', SettingsPage::SLUG, array( SettingsPage::class, 'render' ) );
+		// Shown here too. The hook has to be passed on: it starts with the menu's title, which has
+		// the number of tasks due in it.
+		if ( false !== $hook ) {
+			App::support()->screens( $hook );
+		}
 	}
 
 	/** Keep the To-do menu open on the Categories screen. */
@@ -60,9 +70,7 @@ final class Menu {
 	}
 
 	public static function assets( string $hook ): void {
-		$screen = get_current_screen();
-		$ours   = str_contains( $hook, self::SLUG ) || 'index.php' === $hook || ( $screen && Tasks::POST_TYPE === $screen->post_type );
-		if ( $ours ) {
+		if ( 'index.php' === $hook || Footer::isOurs() ) {
 			wp_enqueue_style( 'tdh-admin', App::url( 'assets/admin.css' ), array(), App::version() );
 		}
 	}

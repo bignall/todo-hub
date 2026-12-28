@@ -1,0 +1,57 @@
+/* To-do → Setup Checklist. */
+.tdh-setup__top { display: flex; gap: 18px; align-items: center; margin: 16px 0 20px; }
+.tdh-setup__top img { flex: none; border-radius: 12px; }
+.tdh-setup__top h1 { padding: 0; font-size: 26px; line-height: 1.25; }
+.tdh-setup__top p { margin: 6px 0 0; color: #50575e; font-size: 15px; }
+
+.tdh-setup__progress { display: flex; gap: 16px; align-items: center; margin: 0 0 24px; font-size: 14px; }
+.tdh-setup__track { flex: 1; height: 8px; overflow: hidden; border-radius: 4px; background: #dcdcde; }
+.tdh-setup__track span { display: block; height: 100%; border-radius: 4px; background: #00a32a; }
+
+.tdh-setup__card { margin: 0 0 20px; border: 1px solid #c3c4c7; border-radius: 8px; background: #fff; }
+.tdh-setup__card summary { position: relative; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 18px 52px 18px 24px; border-radius: 8px; cursor: pointer; list-style: none; }
+.tdh-setup__card summary::-webkit-details-marker { display: none; }
+.tdh-setup__card summary::after { content: ""; position: absolute; top: 25px; right: 28px; width: 7px; height: 7px; border: solid #787c82; border-width: 0 2px 2px 0; transform: rotate(-45deg); }
+.tdh-setup__card[open] summary::after { transform: rotate(45deg); }
+.tdh-setup__card[open] summary { border-bottom: 1px solid #dcdcde; border-radius: 8px 8px 0 0; }
+.tdh-setup__card summary:focus-visible { outline: 2px solid var(--wp-admin-theme-color, #2271b1); outline-offset: 2px; }
+.tdh-setup__card h2 { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.35; }
+.tdh-setup__pill { padding: 3px 9px; border-radius: 4px; background: #f0f0f1; color: #50575e; font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.tdh-setup__pill--done { background: #edfaef; color: #14532d; }
+.tdh-setup__note { color: #50575e; font-size: 14px; }
+
+.tdh-setup__steps { margin: 0; padding: 0 24px; list-style: none; }
+.tdh-setup__steps li { display: flex; gap: 18px; align-items: center; margin: 0; padding: 20px 0; }
+.tdh-setup__steps li + li { border-top: 1px solid #dcdcde; }
+.tdh-setup__mark { box-sizing: border-box; flex: none; width: 26px; height: 26px; border: 2px solid #8c8f94; border-radius: 50%; }
+.tdh-setup__mark--done { border-color: #00a32a; color: #00a32a; font-size: 22px; line-height: 22px; }
+.tdh-setup__text { flex: 1; min-width: 0; }
+.tdh-setup__text h3 { margin: 0 0 5px; font-size: 15px; line-height: 1.4; }
+.tdh-setup__text p { margin: 0; color: #50575e; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.tdh-setup__optional { color: #50575e; font-weight: 400; }
+.tdh-setup__do { display: flex; flex: none; flex-direction: column; gap: 8px; align-items: flex-end; }
+
+.tdh-setup__plugins { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 24px; list-style: none; }
+.tdh-setup__plugins li { display: flex; flex-direction: column; margin: 0; padding: 18px 20px; border: 1px solid #c3c4c7; border-radius: 8px; }
+.tdh-setup__plugins h3 { margin: 0 0 5px; font-size: 15px; }
+.tdh-setup__plugins p { margin: 0; color: #50575e; font-size: 14px; line-height: 1.5; }
+.tdh-setup__plugins .tdh-setup__links { margin-top: auto; padding-top: 10px; }
+.tdh-setup__links > * + * { margin-left: 14px; }
+.tdh-setup__card .tdh-about__how { margin: 0; padding: 0 24px 20px; }
+
+.tdh-setup__hide { margin: 28px 0 0; text-align: center; font-size: 14px; }
+
+@media (max-width: 1100px) {
+	.tdh-setup__plugins { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 782px) {
+	.tdh-setup__card summary { padding-right: 44px; padding-left: 16px; }
+	.tdh-setup__card summary::after { right: 20px; }
+	.tdh-setup__plugins { padding: 16px; }
+	.tdh-setup__steps { padding: 0 16px; }
+	.tdh-setup__steps li { flex-wrap: wrap; align-items: flex-start; gap: 12px; }
+	.tdh-setup__text { flex-basis: calc(100% - 38px); }
+	.tdh-setup__do { flex: 0 1 calc(100% - 38px); flex-flow: row wrap; align-items: center; gap: 8px 16px; margin-left: 38px; }
+	.tdh-setup__plugins { grid-template-columns: minmax(0, 1fr); }
+	.tdh-setup__card .tdh-about__how { padding: 0 16px 16px; }
+}

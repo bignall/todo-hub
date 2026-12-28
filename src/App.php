@@ -10,10 +10,13 @@ declare(strict_types=1);
 namespace TodoHub;
 
 use TodoHub\Vendor\Bignall\WPFoundation\Plugin;
+use TodoHub\Vendor\Bignall\WPFoundation\Support\Support;
 
 final class App {
 
 	private static ?Plugin $plugin = null;
+
+	private static ?Support $support = null;
 
 	public static function boot( Plugin $plugin ): void {
 		self::$plugin = $plugin;
@@ -42,6 +45,10 @@ final class App {
 			Admin\SettingsPage::init();
 			Admin\GooglePage::init();
 			Admin\DashboardWidget::init();
+			Admin\Setup::init();
+			Admin\HelpPage::init();
+			Admin\AboutPage::init();
+			Admin\Footer::init();
 		}
 	}
 
@@ -50,6 +57,11 @@ final class App {
 			throw new \LogicException( 'To-do Hub is not ready yet.' );
 		}
 		return self::$plugin;
+	}
+
+	/** The support box, with free registration. Not before init, so its text isn't translated too early. */
+	public static function support(): Support {
+		return self::$support ??= Bootstrap::support();
 	}
 
 	public static function url( string $path = '' ): string {

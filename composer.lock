@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bade742525037968ced8b907573bbf57",
+    "content-hash": "788169f719b0021d36cb945f0a1032c6",
     "packages": [
         {
             "name": "bignall/wp-foundation",
-            "version": "0.1.3",
+            "version": "0.1.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bignall/wp-foundation.git",
-                "reference": "1c9806045f61d35746d25079cbddc208609b4786"
+                "reference": "a0076bdf129ffcced8df33a774af91fb9b13758d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bignall/wp-foundation/zipball/1c9806045f61d35746d25079cbddc208609b4786",
-                "reference": "1c9806045f61d35746d25079cbddc208609b4786",
+                "url": "https://api.github.com/repos/bignall/wp-foundation/zipball/a0076bdf129ffcced8df33a774af91fb9b13758d",
+                "reference": "a0076bdf129ffcced8df33a774af91fb9b13758d",
                 "shasum": ""
             },
             "require": {
@@ -63,9 +63,9 @@
             ],
             "support": {
                 "issues": "https://github.com/bignall/wp-foundation/issues",
-                "source": "https://github.com/bignall/wp-foundation/tree/0.1.3"
+                "source": "https://github.com/bignall/wp-foundation/tree/0.1.11"
             },
-            "time": "2026-11-10T22:53:51+00:00"
+            "time": "2026-12-06T02:31:56+00:00"
         }
     ],
     "packages-dev": [
@@ -5123,5 +5123,5 @@
     "platform-overrides": {
         "php": "8.1.0"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }

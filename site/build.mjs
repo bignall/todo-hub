@@ -28,7 +28,7 @@ const summaries = {
 	tasks: 'Adding tasks, due dates and times, repeats, priorities, how the list is sorted, and ticking things off.',
 	'all-your-sites': 'One list for every site: a hub keeps the tasks, connectors send theirs to it.',
 	'google-calendar': 'Dated tasks on a "To-do" calendar in your Google account, kept up to date.',
-	'works-with': 'The tasks Pulse Question, Where to Buy and Ad Network add for you, and how to turn them off.',
+	'works-with': 'The tasks Pulse Question, Recommendation Shelf and Ad Network add for you, and how to turn them off.',
 	developers: 'Add, update and complete tasks from your own plugin, and hear when they\'re done.',
 	'rest-api': 'The hub\'s REST API: routes, fields, authentication and completion callbacks.',
 	privacy: 'What To-do Hub stores, what it sends where, and what uninstalling removes.',

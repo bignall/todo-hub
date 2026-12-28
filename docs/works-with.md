@@ -11,12 +11,12 @@ These plugins add tasks to To-do Hub when something needs you. They tick the tas
 
 Turn them off under **Questions → Settings → To-do list**.
 
-## Where to Buy
+## Recommendation Shelf
 
 - **Fix store links on *item***, when a published item's store links don't all show. It's high priority when no button shows at all.
 - **Review N items waiting for approval**, while items are pending.
 
-Turn them off under **Where to Buy → General Settings → To-do list**.
+Turn them off under **Recommendation Shelf → General Settings → To-do and uninstall**.
 
 ## Ad Network
 

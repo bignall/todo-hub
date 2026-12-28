@@ -4,7 +4,7 @@ Tags: to-do, tasks, task list, reminders, productivity
 Requires at least: 6.4
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 0.3.1
+Stable tag: 0.4.0
 License: GPLv2 or later
 
 One central to-do list, sorted by what needs doing first. Other plugins can add tasks and hear when they're done.
@@ -53,7 +53,21 @@ To-do → Settings → Google Calendar, on the hub. You need your own Google OAu
 
 To-do Hub only asks to manage a calendar it creates itself; it can't see your other calendars. Changes are copied from the task list to the calendar, not back.
 
+== External services ==
+
+* Google Calendar, only if you connect it: each task with a due date is sent to a calendar in your own Google account.
+* Your hub, only if you set this site to Connector: the tasks this site and its plugins add or change.
+* RB Creative Solutions (rbcreativesolutions.net), only if you fill in the free registration form: your name, email address and whether you want tips and news, with the site's address and language and the plugin and WordPress versions. Privacy policy: https://rbcreativesolutions.net/privacy-policy/
+
 == Changelog ==
+
+= 0.4.0 =
+* New: a Setup Checklist, first in the To-do menu, with a bar showing how far along you are. Steps tick themselves when they're done, and the ones that aren't for you can be skipped. A site that sends its tasks to a hub has its own steps. It leaves the menu when everything is done, or when you hide it.
+* New: a Help page with answers to common questions, links to the settings they're about, and your version details ready to copy.
+* New: an About page with the guides, support and free registration, features that are easy to miss, and the free plugins that add tasks to the list.
+* A support box on Settings, with optional free registration shared with RB Creative Solutions' other plugins. Nothing is sent unless you fill in the form. Each user can hide it.
+* Every To-do Hub screen has a line at the bottom with the plugin's version.
+* Built on WP Foundation 0.1.11.
 
 = 0.3.1 =
 * The plugin's author is now RB Creative Solutions.

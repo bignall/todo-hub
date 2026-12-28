@@ -13,6 +13,7 @@
 | Connected sites | Your hub | Each task the connected site or its plugins add or change |
 | Completion callbacks | The connected site that added the task | That a task was completed or reopened, with its id and key |
 | Google Calendar | Google | For each task with a due date: its title, notes, link and due date and time |
+| Free registration | RB Creative Solutions | Only if you fill in the form on **Settings** or **About**: your name, email address and whether you want tips and news, with the site's address and language and the plugin and WordPress versions |
 
 Nothing goes to anyone else. To-do Hub doesn't phone home: if it asks why you're deactivating it, your answer is kept on your own site.
 

@@ -21,6 +21,8 @@ final class ConnectorPage {
 
 	public static function init(): void {
 		add_action( 'admin_post_tdh_flush_outbox', array( self::class, 'handleFlush' ) );
+		// The last answer was for the old address or login.
+		add_action( 'update_option_' . Settings::OPTION, static fn () => delete_transient( 'tdh_ping' ) );
 	}
 
 	/**
@@ -36,6 +38,12 @@ final class ConnectorPage {
 		$result = Client::request( 'GET', '/ping' );
 		set_transient( 'tdh_ping', $result, MINUTE_IN_SECONDS );
 		return $result;
+	}
+
+	/** Whether the hub answers, and accepts this site's login. */
+	public static function connected(): bool {
+		$ping = self::ping();
+		return Client::OK === $ping['outcome'] && is_array( $ping['data'] ) && 'hub' === ( $ping['data']['mode'] ?? '' );
 	}
 
 	/** One line on the connection, for this page and the settings page. */

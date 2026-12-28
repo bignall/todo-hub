@@ -29,7 +29,7 @@ final class SettingsPage {
 			<h1><?php esc_html_e( 'To-do Settings', 'todo-hub' ); ?></h1>
 			<form method="post" action="options.php">
 				<?php settings_fields( 'tdh_settings' ); ?>
-				<h2><?php esc_html_e( 'This site', 'todo-hub' ); ?></h2>
+				<h2 id="tdh-role"><?php esc_html_e( 'This site', 'todo-hub' ); ?></h2>
 				<table class="form-table" role="presentation">
 					<tr>
 						<th scope="row"><?php esc_html_e( 'Role', 'todo-hub' ); ?></th>
@@ -49,7 +49,7 @@ final class SettingsPage {
 				</table>
 
 				<?php if ( Settings::isConnector() ) : ?>
-					<h2><?php esc_html_e( 'Hub connection', 'todo-hub' ); ?></h2>
+					<h2 id="tdh-hub"><?php esc_html_e( 'Hub connection', 'todo-hub' ); ?></h2>
 					<?php ConnectorPage::status( true ); ?>
 					<p class="description">
 						<?php esc_html_e( 'On the hub site: add a user with the "To-do Connector" role, then in that user\'s profile create an application password named after this site. Enter them here. The hub must use https.', 'todo-hub' ); ?>
@@ -80,7 +80,7 @@ final class SettingsPage {
 					<?php GooglePage::render(); ?>
 				<?php endif; ?>
 
-				<h2><?php esc_html_e( 'Task list', 'todo-hub' ); ?></h2>
+				<h2 id="tdh-list"><?php esc_html_e( 'Task list', 'todo-hub' ); ?></h2>
 				<table class="form-table" role="presentation">
 					<tr>
 						<th scope="row"><?php esc_html_e( 'Moving up the list', 'todo-hub' ); ?></th>
@@ -102,7 +102,7 @@ final class SettingsPage {
 							<p class="description"><?php esc_html_e( 'Overdue tasks and tasks due today always come first. So with the defaults, a low-priority task due in 3 days sits alongside high-priority tasks with no due date.', 'todo-hub' ); ?></p>
 						</td>
 					</tr>
-					<tr>
+					<tr id="tdh-private">
 						<th scope="row"><?php esc_html_e( 'Private site', 'todo-hub' ); ?></th>
 						<td>
 							<label>
@@ -112,7 +112,7 @@ final class SettingsPage {
 							<p class="description"><?php esc_html_e( 'For a site that exists only to hold your to-do list. Don\'t turn this on for a public site.', 'todo-hub' ); ?></p>
 						</td>
 					</tr>
-					<tr>
+					<tr id="tdh-remove">
 						<th scope="row"><?php esc_html_e( 'When deleting the plugin', 'todo-hub' ); ?></th>
 						<td>
 							<label>
