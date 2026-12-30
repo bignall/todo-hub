@@ -16,7 +16,7 @@ Turn them off under **Questions → Settings → To-do list**.
 - **Fix store links on *item***, when a published item's store links don't all show. It's high priority when no button shows at all.
 - **Review N items waiting for approval**, while items are pending.
 
-Turn them off under **Recommendation Shelf → General Settings → To-do and uninstall**.
+Turn them off under **Recommendation Shelf → General Settings → To-do**.
 
 ## Ad Network
 

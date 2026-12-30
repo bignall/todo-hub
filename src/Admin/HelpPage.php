@@ -195,8 +195,8 @@ final class HelpPage {
 					__( 'Yes. Give them a user account with the <strong>To-do Connector</strong> role. They can see and change every task, and nothing else on the site.', 'todo-hub' ),
 				),
 				__( 'Will I lose my tasks if I deactivate or delete the plugin?', 'todo-hub' ) => array(
-					/* translators: %s: link to "Settings → When deleting the plugin" */
-					sprintf( __( 'No. They come back when you install it again. They’re only deleted if you delete the plugin after ticking <strong>Also delete all tasks, categories and settings</strong> under %s.', 'todo-hub' ), self::settings( 'tdh-remove', __( 'Settings → When deleting the plugin', 'todo-hub' ) ) ),
+					/* translators: %s: link to "Settings → Uninstall" */
+					sprintf( __( 'No. They come back when you install it again. They’re only deleted if you delete the plugin after ticking <strong>Also delete all tasks, categories and settings</strong> under %s.', 'todo-hub' ), self::settings( 'tdh-remove', __( 'Settings → Uninstall', 'todo-hub' ) ) ),
 				),
 			),
 		);

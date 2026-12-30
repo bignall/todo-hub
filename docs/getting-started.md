@@ -28,7 +28,7 @@ If you run several WordPress sites, choose one to keep the list: the **hub**. In
 
 ## A site just for your list
 
-If the hub is a site you made only for your to-do list (for example todo.example.com), turn on **To-do → Settings → Private site**. Visitors who aren't logged in are then sent to the login page. Don't turn this on for a public site.
+If the hub is a site you made only for your to-do list (for example todo.example.com), turn on **To-do → Settings → This site → Private site**. Visitors who aren't logged in are then sent to the login page. Don't turn this on for a public site.
 
 ## Keep the clock running
 

@@ -4,7 +4,7 @@ Tags: to-do, tasks, task list, reminders, productivity
 Requires at least: 6.4
 Tested up to: 6.8
 Requires PHP: 8.1
-Stable tag: 0.4.0
+Stable tag: 0.4.1
 License: GPLv2 or later
 
 One central to-do list, sorted by what needs doing first. Other plugins can add tasks and hear when they're done.
@@ -60,6 +60,10 @@ To-do Hub only asks to manage a calendar it creates itself; it can't see your ot
 * RB Creative Solutions (rbcreativesolutions.net), only if you fill in the free registration form: your name, email address and whether you want tips and news, with the site's address and language and the plugin and WordPress versions. Privacy policy: https://rbcreativesolutions.net/privacy-policy/
 
 == Changelog ==
+
+= 0.4.1 =
+* Settings has tabs: This site, Google Calendar, Task list and Uninstall. Saving says so, and brings you back to the tab you were on.
+* If you choose to delete your data with the plugin, the Uninstall tab shows a red mark, and saving asks you to confirm first. On a multisite network, that option is only on the main site, because that is the one that counts, for every site in the network.
 
 = 0.4.0 =
 * New: a Setup Checklist, first in the To-do menu, with a bar showing how far along you are. Steps tick themselves when they're done, and the ones that aren't for you can be skipped. A site that sends its tasks to a hub has its own steps. It leaves the menu when everything is done, or when you hide it.

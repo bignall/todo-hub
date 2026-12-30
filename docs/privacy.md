@@ -19,4 +19,4 @@ Nothing goes to anyone else. To-do Hub doesn't phone home: if it asks why you're
 
 ## Uninstalling
 
-Deactivating keeps everything. To remove all of To-do Hub's data when you delete the plugin, first tick **To-do → Settings → When deleting the plugin**. Deleting the plugin then removes all tasks, categories and settings. The events on your Google "To-do" calendar stay in Google; delete that calendar there if you no longer want it.
+Deactivating keeps everything. To remove all of To-do Hub's data when you delete the plugin, first tick **To-do → Settings → Uninstall → Also delete all tasks, categories and settings**, and confirm when you save. On a multisite network, that's on the main site, and it goes for every site in the network. Deleting the plugin then removes all tasks, categories and settings. The events on your Google "To-do" calendar stay in Google; delete that calendar there if you no longer want it.

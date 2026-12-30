@@ -10,13 +10,13 @@ The hub needs **https**, because WordPress only accepts application passwords ov
 
 On the **hub**:
 
-1. Under **To-do → Settings → Role**, keep **Hub**. The page shows the address other sites connect to.
+1. Under **To-do → Settings → This site**, keep **Hub**. The page shows the address other sites connect to.
 2. Under **Users → Add New**, add a user with the **To-do Connector** role. It can only work with tasks.
 3. In that user's profile, under **Application Passwords**, create one named after the other site, and copy it.
 
 On each **other site**:
 
-1. Under **To-do → Settings → Role**, choose **Connector**.
+1. Under **To-do → Settings → This site**, choose **Connector**.
 2. Enter the hub's address, the user name and the application password, and save.
 3. The page says whether the connection works. **To-do** on that site then shows the tasks it has sent, with a link to the hub.
 

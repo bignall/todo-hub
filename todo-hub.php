@@ -3,7 +3,7 @@
  * Plugin Name:       To-do Hub
  * Plugin URI:        https://bignall.github.io/todo-hub/
  * Description:       One central to-do list, sorted by what needs doing first: overdue and due-soon tasks rise to the top. Other plugins can add tasks and hear when they're done.
- * Version:           0.4.0
+ * Version:           0.4.1
  * Requires at least: 6.4
  * Requires PHP:      8.1
  * Author:            RB Creative Solutions
